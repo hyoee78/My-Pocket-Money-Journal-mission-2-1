@@ -1,5 +1,11 @@
 # 나만의 용돈 기입장
 
+### [💜 라일락 가계부 열기 ↗](https://lilac-pocket-journal.luckyaudio.chatgpt.site)
+
+개인용 웹 가계부는 소유자 계정으로 로그인해 이용하세요. 거래는 브라우저에 저장되며 아래 Python 프로그램과 동기화되지 않습니다.
+
+## Python 콘솔 프로그램
+
 Python 3.10 이상과 표준 라이브러리만 사용합니다. Windows PowerShell에서 압축을 풀고 budget_app과 tests가 보이는 폴더에서 한 줄씩 실행합니다. 정상 종료 코드는 0, 입력·파일 오류는 1입니다. 모든 명령과 하위 명령 뒤에 -help를 붙일 수 있습니다.
 
 ## 처음 사용하기
